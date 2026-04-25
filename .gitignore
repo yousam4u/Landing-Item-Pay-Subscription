@@ -1,0 +1,21 @@
+# 환경 변수 (API 키 포함 - 절대 GitHub 업로드 금지)
+.env
+.env.local
+.env.development
+.env.production
+.env.*.local
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Netlify
+.netlify/
+
+# API 키 실수 방지
+*.key
+*.secret
+*.pem
+
+.env_Backup
+.env

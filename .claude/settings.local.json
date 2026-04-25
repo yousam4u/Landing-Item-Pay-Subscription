@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc:*)",
+      "Bash(node -e ':*)",
+      "Bash(start:*)",
+      "Bash(node replaceCss.js)",
+      "Bash(node replaceSolutions.js)",
+      "Bash(del replaceSolutions.js)",
+      "Bash(node reSolutions.js)",
+      "Bash(node reSections.js)",
+      "Bash(npm i:*)",
+      "Bash(claude:*)",
+      "Bash(cmd:*)",
+      "Bash(grep -n \"^\\\\.env$\" \"C:/antigravity - auto/Landing-Item-Pay-Subscription/.gitignore\")",
+      "Bash(curl:*)",
+      "WebSearch",
+      "WebFetch(domain:lbox.kr)",
+      "WebFetch(domain:www.easylaw.go.kr)",
+      "WebFetch(domain:www.nepla.ai)",
+      "WebFetch(domain:cuk.or.kr)",
+      "WebFetch(domain:easylaw.go.kr)",
+      "WebFetch(domain:www.ftc.go.kr)",
+      "WebFetch(domain:www.koreanlii.or.kr)",
+      "WebFetch(domain:www.korea.kr)"
+    ]
+  }
+}
